@@ -56,5 +56,5 @@
 
 # Диаграмма классов веб приложения расписания занятий
 
-[UML Class](https://github.com/Viska97/design2019/blob/master/files/classes.txt)<br>
-![none](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/Viska97/design2019/master/files/classes.txt)<br>
+[UML Class](https://github.com/Viska97/design2019/blob/master/files/uml-classes.txt)<br>
+![none](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/Viska97/design2019/master/files/uml-classes.txt)<br>
