@@ -44,7 +44,7 @@
 
 Для отображения wiki страниц был добавлен модуль [ngx-markdown](https://www.npmjs.com/package/ngx-markdown). Для страницы нужно добавить к разметке компонент `markdown` : `<markdown src="https://raw.githubusercontent.com/wiki/viska97/design2019/referat.md" class="markdown-body"></markdown>`
 
-Для отображения wiki страниц в стиле Github, был добавлен модуль [github-markdown-css](https://www.npmjs.com/package/github-markdown-css), содержащий минимальный набор стилей wiki страниц Github.
+Для отображения wiki страниц в стиле Github был добавлен модуль [github-markdown-css](https://www.npmjs.com/package/github-markdown-css), содержащий минимальный набор стилей wiki страниц Github.
 
 ## Отображение списка лабораторных работ
 
