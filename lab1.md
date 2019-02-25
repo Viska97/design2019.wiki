@@ -1,4 +1,4 @@
-# Постановка задачи: Создать веб-приложение расписания на выбранный день для студентов и преподавателей МГТУ "Станкин"
+# Постановка задачи: Создать веб-приложение расписания на выбранный день для студентов МГТУ "Станкин"
 ## Описание Use Case
 
 ### 1. Идентификатор прецедента
@@ -74,6 +74,12 @@
 
 * изменение (упрощение) проекта и частичное переделывание лабораторной работы
 
-## Uml Use Case
+## Uml Use Case использования приложения расписания
 
-![UML Use Case](http://www.plantuml.com/plantuml/png/jLGzRzDG5DtzAwuyqQ53uhRfm524L1QGkZ0Zaveq8hKhsva0oN741sf5cK7YOs9rcfgOf77-mht_YFFUSvIODYDJTEvvzznpF-A3A7R3k7_QithUYvZYWC9kvoIcusxejUDku5jkEmv2EceyQv0RaSq_9PKXNtFESqdj5Tqqz1SPIiAPf5nAiaOxXlwAlEc_fA5-WPfnoLVgYMqXVF_rzhQkl0wQwy2nh3Et_TBjU13umHbFL74UGJ_bAMV42mGAhVjRMUP2BcrwPH7r8w_jHXuTLkM_yGBaGCxv2Wgvf0I1acyGBf6dsvNpEmL91eZhnwLyb0lvH1XG0PcnieFm3JAVFdbC3uFJiy3t_DXUTr2DxZkNI1jhxnbSp22nz89G3dEfcWyivgf0Xkfp3VJ41wO1peofMWMdsXtI9yWqchTRsI15-CdeWT_fzzoGMZNbdSexRcAa7Kzbk5bT2ybRBdKl1U0OqKVT-AJ_d8wmngWclllV1xEtQVd8p7c2NcPoeSgQvQE4NlGCKilb0-YBMvqzY9B_qEeKaQexLyxbVKNhGnzjA_EILERUSLwprrfEDp5_34daKjkxxKIrFe7CzPrzxXkXpyg6Se6d1SI6bPY-YxdUtWSZjT0brKfpTRqGCzy0_E_k7JQsQh1PXquTxjJXRXtkLR1fOAk2Ze7xMzORwy3pZ_65-Wi0)
+[UML Use Case](https://github.com/Viska97/design2019/blob/master/files/uml-usecase-user.txt)<br>
+![none](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/Viska97/design2019/master/files/uml-usecase-user.txt)<br>
+
+## Uml Use Case разработки приложения расписания
+
+[UML Use Case](https://github.com/Viska97/design2019/blob/master/files/uml-usecase-development.txt)<br>
+![none](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/Viska97/design2019/master/files/uml-usecase-development.txt)<br>
