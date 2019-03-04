@@ -10,8 +10,9 @@ SPA приложение [расписания занятий МГТУ Стан�
 
 ## Создание SPA приложения
 
-* Для создания Http запросов был использован стандартный HTTP клиент Angular `HttpClientModule`. HTTP запросы были вынесены в отдельный сервис `app.service.ts`. Пример запроса: `this.http.get<IStudyResponse>(requestUrl)`.
-* В коде компонента `schedule-daily.component` после выполнения запроса происходит подписка на результат (observer pattern): `this.appService.getSchedule(this.classId,this.subclassId,formattedDate).subscribe(data => this.studies = data.results)`
+* Для создания Http запросов был использован стандартный HTTP клиент Angular `HttpClientModule`. HTTP запросы были вынесены в отдельный сервис `app.service.ts`. Пример запроса: `this.http.get<IStudyResponse>(requestUrl)`
+* В коде компонента `schedule-daily.component` после выполнения запроса происходит подписка на результат запроса и обновление списка занятий (observer pattern): `this.appService.getSchedule(this.classId,this.subclassId,formattedDate).subscribe(data => this.studies = data.results)`
+* Для отображения списка занятий используется компонент `mat-table` из библиотеки `@angular/material`
 
 ## Описание SPA приложения
 
